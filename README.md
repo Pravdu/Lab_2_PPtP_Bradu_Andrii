@@ -1,0 +1,2 @@
+# Lab_2_PPtP_Bradu_Andrii
+Bradu_Andrii_31IPZ
